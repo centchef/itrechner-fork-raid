@@ -15,9 +15,4 @@ def bildgroesse_byte(breite_px, hoehe_px, farbtiefe_bit):
 
     return speicherbedarf_byte
     
-breite_px = int(input("Breite in Pixel: "))
-hoehe_px = int(input("Höhe in Pixel: "))
-farbtiefe_bit = int(input("Farbtiefe in Bit: "))
     
-    
-ausgeben(bildgroesse_byte(breite, hoehe, farbtiefe), "Byte")

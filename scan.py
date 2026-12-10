@@ -2,7 +2,9 @@ import math
 
 def scangroesse_byte(breite_mm, hoehe_mm, dpi, farbtiefe_bit):
 
-    if farbtiefe_bit != 1 and farbtiefe_bit % 8 != 0:
+    FARBTIEFE = [1, 8, 16, 24, 32]
+
+    if farbtiefe_bit not in FARBTIEFE:
         return -1
     
     if dpi < 1 or breite_mm < 1 or hoehe_mm < 1:

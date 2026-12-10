@@ -21,7 +21,7 @@ def test_kleinstes_bild():
 def test_aufrunden():
     assert bildgroesse_byte(3, 3, 1) == 2
 
-def test_ungueltige_bit_eingaben():
+def test_ungueltige_bit_eingabe():
     assert bildgroesse_byte(1920, 1080, 25) == -1
     assert bildgroesse_byte(1920, 1080, 0) == -1
 

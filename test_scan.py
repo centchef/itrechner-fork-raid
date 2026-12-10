@@ -19,5 +19,8 @@ def test_nicht_erlaubte_farbtiefe():
 def test_aufloesung_0_dpi():
     assert scangroesse_byte(210, 297, 0, 24) == -1
 
-def test_breite_0_hoehe_0():
-    assert scangroesse_byte(0, 0, 300, 24) == -1
+def test_breite_0():
+    assert scangroesse_byte(0, 297, 300, 24) == -1
+
+def test_hoehe_0():
+    assert scangroesse_byte(210, 0, 300, 24) == -1

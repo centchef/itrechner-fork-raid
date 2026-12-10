@@ -4,3 +4,7 @@ __pycache__/
 
 # Virtuelle Umgebung
 .venv/
+
+# nix-direnv
+flake.nix
+.envrc

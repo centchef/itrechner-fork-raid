@@ -1,7 +1,7 @@
 import math
 
 def bildgroesse_byte(breite_px, hoehe_px, farbtiefe_bit):
-    erlaubte_farbtiefen =[1, 8, 16, 24, 32]
+    erlaubte_farbtiefen = [1, 8, 16, 24, 32]
 
     #Festlegung der ungültigen Eingaben
     if farbtiefe_bit not in erlaubte_farbtiefen:

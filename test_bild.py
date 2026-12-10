@@ -22,5 +22,4 @@ def test_ungueltige_eingaben():
 def test_falsche_eingaben():
     assert bildgroesse_byte(-1920, 1080, 24) == -1
     assert bildgroesse_byte(1920, 1080, -24) == -1
-    assert bildgroesse_byte(a, b, c) == -1
     

@@ -14,15 +14,15 @@ def raid_6_minimum_drives():
 def raid_10_minimum_drives():
   assert raid_nutzkapazitaet_gb(10, 4, 1000) == 2000
 
-def test raid_0_not_enough_drives():
+def raid_0_not_enough_drives():
   assert raid_nutzkapazitaet_gb(0, 1, 1000) == 2000
-def test raid_1_not_enough_drives():
+def raid_1_not_enough_drives():
   assert raid_nutzkapazitaet_gb(0, 1, 1000) == 1000
-def test raid_5_not_enough_drives():
+def raid_5_not_enough_drives():
   assert raid_nutzkapazitaet_gb(0, 2, 1000) == 2000
-def test raid_6_not_enough_drives():
+def raid_6_not_enough_drives():
   assert raid_nutzkapazitaet_gb(0, 3, 1000) == 2000
-def test raid_10_not_enough_drives():
+def raid_10_not_enough_drives():
   assert raid_nutzkapazitaet_gb(0, 3, 1000) == 2000
 
 def raid_1_odd_number_of_disks():

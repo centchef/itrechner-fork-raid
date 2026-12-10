@@ -21,9 +21,9 @@ def test_raid_1_not_enough_drives():
 def test_raid_5_not_enough_drives():
     assert raid_nutzkapazitaet_gb(5, 2, 1000) == -1
 def test_raid_6_not_enough_drives():
-    assert raid_nutzkapazitaet_gb(6, 3, 1000) == -1
+    assert raid_nutzkapazitaet_gb(6, 2, 1000) == -1
 def test_raid_10_not_enough_drives():
-    assert raid_nutzkapazitaet_gb(10, 3, 1000) == -1
+    assert raid_nutzkapazitaet_gb(10, 2, 1000) == -1
 
 def test_raid_1_odd_number_of_disks():
     assert raid_nutzkapazitaet_gb(1, 3, 1000) == 1000

@@ -9,8 +9,6 @@ def raid_nutzkapazitaet_gb(level: int, anzahl_platten: int, plattengroesse_gb: i
 
     if level not in [0, 1, 5, 6, 10]:
         return -1
-    if anzahl_platten < 1:
-        return -1
     if plattengroesse_gb < 1:
         return -1
 
